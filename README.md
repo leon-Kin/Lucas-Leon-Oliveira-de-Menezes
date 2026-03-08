@@ -1,5 +1,3 @@
-# Lucas-Leon-Oliveira-de-Menezes
-
 # Olá, eu sou Lucas Leon 👋
 
 💻 Estudante de Tecnologia da Informação  
